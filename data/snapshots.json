@@ -11526,5 +11526,13 @@
     "official_buy": 11.75,
     "official_sell": 11.75,
     "usd_eur": 0.93423
+  },
+  {
+    "ts": "2026-12-19T08:38:33.527Z",
+    "blue_buy": 11.87,
+    "blue_sell": 11.94,
+    "official_buy": 11.74,
+    "official_sell": 11.74,
+    "usd_eur": 0.93423
   }
 ]
